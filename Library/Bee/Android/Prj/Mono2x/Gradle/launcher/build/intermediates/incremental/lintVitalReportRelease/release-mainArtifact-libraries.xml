@@ -1,0 +1,19 @@
+<libraries>
+  <library
+      name="C:\unity\TowerHN\Library\Bee\Android\Prj\Mono2x\Gradle@@:unityLibrary::release"
+      jars="C:\unity\TowerHN\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\.transforms\61a2ab3e2f29d9c67f67ce042630465b\transformed\out\jars\classes.jar;C:\unity\TowerHN\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\.transforms\61a2ab3e2f29d9c67f67ce042630465b\transformed\out\jars\libs\R.jar;C:\unity\TowerHN\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\.transforms\61a2ab3e2f29d9c67f67ce042630465b\transformed\out\jars\libs\unity-classes.jar"
+      resolved="Gradle:unityLibrary:unspecified"
+      folder="C:\unity\TowerHN\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\.transforms\61a2ab3e2f29d9c67f67ce042630465b\transformed\out"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="__local_aars__:C:\unity\TowerHN\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\libs\unity-classes.jar:unspecified@jar"
+      jars="C:\unity\TowerHN\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\libs\unity-classes.jar"
+      resolved="__local_aars__:C:\unity\TowerHN\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\libs\unity-classes.jar:unspecified"/>
+</libraries>
