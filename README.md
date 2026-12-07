@@ -21,20 +21,16 @@ The project also includes an instruction mode that demonstrates the recursive so
 ## Screenshots
 
 ### Gameplay
-
-![TowerHN Gameplay](Screenshots/gameplay.jpg)
+![TowerHN Gameplay](gameplay.jpg)
 
 ### Pause Menu
-
-![TowerHN Pause Menu](Screenshots/pause-menu.jpg)
+![TowerHN Pause Menu](pause-menu.jpg)
 
 ### Level Selection
-
-![TowerHN Level Selection](Screenshots/level-selection.jpg)
+![TowerHN Level Selection](level-selection.jpg)
 
 ### Game Mode Selection
-
-![TowerHN Game Mode Selection](Screenshots/game-mode-selection.jpg)
+![TowerHN Game Mode Selection](game-mode-selection.jpg)
 
 ## Key Features
 
